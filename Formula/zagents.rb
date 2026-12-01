@@ -5,21 +5,21 @@
 class Zagents < Formula
   desc "ZAgents CLI — local agent runtime and management tool (Multica fork)"
   homepage "https://github.com/cnt-ai-corp/multica"
-  version "0.13.0-mz.1"
+  version "0.13.0-mz.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.1/zagents-cli-0.13.0-mz.1-darwin-amd64.tar.gz"
-      sha256 "a555aa4673de8fa6b1d58fe8dfad879e6fb8676660a6ab0605cd7b8e7f23c24a"
+      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.2/zagents-cli-0.13.0-mz.2-darwin-amd64.tar.gz"
+      sha256 "04360368ddd9bbfd2effc240f68590e28a548c164d13a75abb6853b89ddf1584"
 
       define_method(:install) do
         bin.install "zagents"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.1/zagents-cli-0.13.0-mz.1-darwin-arm64.tar.gz"
-      sha256 "a7ff07e2dfee2fe253c83482c809b55947257ea3c9e0622e3a4ea4076918092a"
+      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.2/zagents-cli-0.13.0-mz.2-darwin-arm64.tar.gz"
+      sha256 "026080b055072598ce07c99c19177cff52e279acca508c095538b42f46ece062"
 
       define_method(:install) do
         bin.install "zagents"
@@ -29,15 +29,15 @@ class Zagents < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.1/zagents-cli-0.13.0-mz.1-linux-amd64.tar.gz"
-      sha256 "d82cc880c4ff130a2c0a102b9c402cb60ae814e6de91af86833d7240e9b93e0a"
+      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.2/zagents-cli-0.13.0-mz.2-linux-amd64.tar.gz"
+      sha256 "4f0dba550d19a28f69945f1ea6222feddfc0a097a60ee226bda31c1b80dc5e68"
       define_method(:install) do
         bin.install "zagents"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.1/zagents-cli-0.13.0-mz.1-linux-arm64.tar.gz"
-      sha256 "ddf1fc63d08e960ad6d07fc37368b4b3b64b360491eaefd2cf5bbfde42d49ad6"
+      url "https://github.com/cnt-ai-corp/zagents-releases/releases/download/v0.13.0-mz.2/zagents-cli-0.13.0-mz.2-linux-arm64.tar.gz"
+      sha256 "3fa6bbd77d69c5f3b4b2b2880c4a3d228c0606c60256f11d422935522b683ac1"
       define_method(:install) do
         bin.install "zagents"
       end
